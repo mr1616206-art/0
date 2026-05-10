@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OSTORA - Combo Reach</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif !important;
+        }
+        body {
+            background-color: #0a0a0a;
+            color: white;
+            line-height: 1.6;
+            padding-top: 80px; 
+        }
+
+        p, li, span { font-size: 13px; color: #b0b0b0; font-weight: 400; }
+        h1, h2 { font-weight: 900; color: #d4af37; }
+
+        .container {
+            width: 100%;
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* الهيدر الثابت والموسط */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            display: flex;
+            justify-content: center; 
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px solid #282828;
+        }
+        .logo-area { text-align: center; }
+        .logo-main { font-size: 22px; color: #d4af37; font-weight: 900; display: block; }
+        .logo-sub { font-size: 10px; color: #666; display: block; margin-top: -5px; }
+
+        .card-dark {
+            background-color: #171718;
+            padding: 25px;
+            border-radius: 25px;
+            margin-bottom: 25px;
+            border: 1px solid #282828;
+        }
+
+        .hero-bullets {
+            text-align: right;
+            list-style: none;
+            margin: 20px 0;
+        }
+        .hero-bullets li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            color: #ccc;
+        }
+        .hero-bullets li::before { content: "●"; color: #d4af37; margin-left: 10px; font-size: 10px; }
+
+        .main-gold-btn {
+            background: linear-gradient(90deg, #d4af37, #b8860b);
+            color: #0a0a0a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 900;
+            font-size: 18px;
+            gap: 10px;
+        }
+
+        .solution-box {
+            border: 1px solid rgba(37, 211, 102, 0.3);
+            padding: 20px;
+            border-radius: 20px;
+            background: rgba(37, 211, 102, 0.02);
+            text-align: right;
+            margin-bottom: 40px;
+        }
+        .check-list li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            font-size: 13px;
+        }
+        .icon-green { color: #25d366; margin-left: 10px; }
+
+        .discount-banner {
+            background: #000;
+            color: #fff;
+            text-align: center;
+            padding: 8px 0;
+            font-weight: 900;
+            font-size: 18px;
+            margin-bottom: 12px;
+            border-radius: 12px;
+            border: 1px solid #333;
+        }
+
+        .starter-label {
+            display: block;
+            color: #fff;
+            font-size: 20px;
+            font-weight: 900;
+            margin-top: 10px;
+            text-transform: uppercase;
+        }
+
+        .img-features {
+            text-align: right;
+            margin: 15px 0;
+            padding-right: 10px;
+        }
+        .img-features span {
+            display: block;
+            color: #fff;
+            font-size: 13px;
+            margin-bottom: 6px;
+            font-weight: 900;
+        }
+
+        .badge { background: #0A1428; color: #d4af37; padding: 5px 12px; border-radius: 50px; font-size: 11px; margin-bottom: 10px; display: inline-block; border: 1px solid #d4af37; }
+        .main-img { width: 100%; border-radius: 20px; margin-bottom: 15px; border: 1px solid #333; }
+        .price-tag { font-size: 26px; color: #d4af37; font-weight: 900; margin-bottom: 10px; text-align: center; }
+        .old-p { text-decoration: line-through; color: #666; font-size: 16px; margin-left: 10px; }
+        
+        .cta-btn { 
+            background: #0A1428; 
+            color: #d4af37; 
+            padding: 15px; 
+            border-radius: 50px; 
+            text-decoration: none; 
+            display: block; 
+            text-align: center;
+            font-size: 16px; 
+            border: 1px solid #d4af37;
+            font-weight: 700;
+        }
+
+        .whatsapp-footer {
+            background-color: rgba(37, 211, 102, 0.03);
+            border: 1px solid rgba(37, 211, 102, 0.1);
+            padding: 12px;
+            border-radius: 50px;
+            color: #25d366;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+            margin: 20px 0 40px 0;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-area">
+        <span class="logo-main">الأسطورة</span>
+        <span class="logo-sub">Combo Reach</span>
+    </div>
+</header>
+
+<div class="container">
+    <div class="card-dark">
+        <p style="color: #25d366; font-size: 12px; margin-bottom: 10px; text-align: center;">● متاح الآن • نتائج من الأسبوع الأول</p>
+        <h1 style="text-align: center; font-size: 28px; line-height: 1.2;">انتشار آمن<br><span style="color: white;">بدون تسليم أي بيانات</span></h1>
+        <p style="margin: 15px 0; text-align: center; color: #ccc;">نجهز لك فيديوهات احترافية مضمونة الانتشار + خطة نشر استراتيجية. متابعون حقيقيون، تفاعل عضوي، وأمان كامل لحسابك.</p>
+        
+        <ul class="hero-bullets">
+            <li>لا نطلب الوصول لحسابك أبدًا</li>
+            <li>فيديوهات جاهزة للنشر فورًا</li>
+            <li>زيادة المتابعين والتفاعل الحقيقي</li>
+        </ul>
+
+        <a href="#offers" class="main-gold-btn">💎 عرض الباقات</a>
+    </div>
+
+    <div class="solution-box">
+        <h2 style="font-size: 20px; margin-bottom: 15px; text-align: center; color: white;">الحل مع كومبو الانتشار</h2>
+        <ul class="check-list" style="list-style: none;">
+            <li><span class="icon-green">✔</span> لا نطلب حسابك أبدًا – أنت تتحكم بالكامل</li>
+            <li><span class="icon-green">✔</span> فيديوهات محترفة مصممة للانتشار</li>
+            <li><span class="icon-green">✔</span> خطة نشر استراتيجية مدروسة</li>
+            <li><span class="icon-green">✔</span> خصوصية 100% وأمان كامل لبياناتك</li>
+        </ul>
+    </div>
+
+    <h2 id="offers" style="text-align: center; margin-bottom: 20px;">الباقات المتاحة</h2>
+
+    <div class="card-dark">
+        <div class="discount-banner">50% OFF</div>
+        <div style="text-align: center;">
+            <span class="badge">🚀 الأكثر طلباً</span>
+            <img src="pic2.jpg" alt="1" class="main-img">
+            <span class="starter-label">Starter</span>
+            <div class="price-tag"><span class="old-p">799 ج.م</span> 350 ج.م</div>
+        </div>
+        <div class="img-features">
+            <span>5 فيديوهات ✅</span>
+            <span>إرشادات النشر ✅</span>
+            <span>هاشتاجات قوية ✅</span>
+            <span>سرعه انتشار الفديو ✅</span>
+        </div>
+        <a href="https://wa.me/201025164438" class="cta-btn">احصل على العرض الآن</a>
+    </div>
+
+    <div class="card-dark">
+        <div class="discount-banner">50% OFF</div>
+        <div style="text-align: center;">
+            <span class="badge">🚀 عرض مميز</span>
+            <img src="pic3.jpg" alt="2" class="main-img">
+            <span class="starter-label">Starter</span>
+            <div class="price-tag"><span class="old-p">799 ج.م</span> 350 ج.م</div>
+        </div>
+        <div class="img-features">
+            <span>5 فيديوهات ✅</span>
+            <span>إرشادات النشر ✅</span>
+            <span>هاشتاجات قوية ✅</span>
+            <span>سرعه انتشار الفديو ✅</span>
+        </div>
+        <a href="https://wa.me/201025164438" class="cta-btn">احصل على العرض الآن</a>
+    </div>
+
+    <div class="card-dark">
+        <div class="discount-banner">50% OFF</div>
+        <div style="text-align: center;">
+            <span class="badge">🚀 عرض خاص</span>
+            <img src="pic4.jpg" alt="3" class="main-img">
+            <span class="starter-label">Starter</span>
+            <div class="price-tag"><span class="old-p">799 ج.م</span> 350 ج.م</div>
+        </div>
+        <div class="img-features">
+            <span>5 فيديوهات ✅</span>
+            <span>إرشادات النشر ✅</span>
+            <span>هاشتاجات قوية ✅</span>
+            <span>سرعه انتشار الفديو ✅</span>
+        </div>
+        <a href="https://wa.me/201025164438" class="cta-btn">احصل على العرض الآن</a>
+    </div>
+
+    <div class="card-dark">
+        <div class="discount-banner">50% OFF</div>
+        <div style="text-align: center;">
+            <span class="badge">🚀 لفترة محدودة</span>
+            <img src="pic5.jpg" alt="4" class="main-img">
+            <span class="starter-label">Starter</span>
+            <div class="price-tag"><span class="old-p">799 ج.م</span>350 ج.م</div>
+        </div>
+        <div class="img-features">
+            <span>5 فيديوهات ✅</span>
+            <span>إرشادات النشر ✅</span>
+            <span>هاشتاجات قوية ✅</span>
+            <span>سرعه انتشار الفديو ✅</span>
+        </div>
+        <a href="https://wa.me/201025164438" class="cta-btn">احصل على العرض الآن</a>
+    </div>
+
+    <div class="card-dark">
+        <div class="discount-banner">50% OFF</div>
+        <div style="text-align: center;">
+            <span class="badge">🚀 عرض ذهبي</span>
+            <img src="pic7.jpg" alt="6" class="main-img">
+            <span class="starter-label">Starter</span>
+            <div class="price-tag"><span class="old-p">799 ج.م</span> 350 ج.م</div>
+        </div>
+        <div class="img-features">
+            <span>5 فيديوهات ✅</span>
+            <span>إرشادات النشر ✅</span>
+            <span>هاشتاجات قوية ✅</span>
+            <span>سرعه انتشار الفديو ✅</span>
+        </div>
+        <a href="https://wa.me/201025164438" class="cta-btn">احصل على العرض الآن</a>
+    </div>
+
+    <div class="card-dark">
+        <div class="discount-banner">50% OFF</div>
+        <div style="text-align: center;">
+            <span class="badge">🚀 عرض العمالقة</span>
+            <img src="pic6.jpg" alt="7" class="main-img">
+            <span class="starter-label">Starter</span>
+            <div class="price-tag"><span class="old-p">799 ج.م</span> 350 ج.م</div>
+        </div>
+        <div class="img-features">
+            <span>5 فيديوهات ✅</span>
+            <span>إرشادات النشر ✅</span>
+            <span>هاشتاجات قوية ✅</span>
+            <span>سرعه انتشار الفديو ✅</span>
+        </div>
+        <a href="https://wa.me/201025164438" class="cta-btn">احصل على العرض الآن</a>
+    </div>
+
+    <a href="https://wa.me/201025164438" class="whatsapp-footer">+201025164438</a>
+</div>
+
+</body>
+</html>
